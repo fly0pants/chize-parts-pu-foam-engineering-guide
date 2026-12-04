@@ -1,0 +1,9 @@
+site_name: Custom PU Foam & Mobility Saddle OEM Spec Manual
+site_description: Technical OEM manual for finished bicycle, e-bike, and electric scooter saddles plus standalone custom high-resilience molded PU foam components.
+site_url: https://chize-parts-pu-foam-engineering-guide.readthedocs.io/
+theme:
+  name: readthedocs
+nav:
+  - Overview & Manufacturing Pillars: index.md
+  - Custom PU Foam RFQ Checklist: custom-pu-foam-checklist.md
+  - OEM Saddle & E-Bike Seat Guide: oem-saddle-spec-guide.md
